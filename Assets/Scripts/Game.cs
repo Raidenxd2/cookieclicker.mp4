@@ -94,7 +94,7 @@ public class Game : MonoBehaviour
         MusicSource = GameObject.FindGameObjectWithTag("music");
         MusicAudioSource = MusicSource.GetComponent<AudioSource>();
         
-        if (File.Exists(Application.persistentDataPath + "/cookie"))
+        if (File.Exists(Application.persistentDataPath + "/cookie") || File.Exists(Application.persistentDataPath + "/cookiev2"))
         {
             LoadPlayer();
         }
