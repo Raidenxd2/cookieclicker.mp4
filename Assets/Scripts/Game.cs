@@ -223,7 +223,10 @@ public class Game : MonoBehaviour
     public void SavePlayer()
     {
         offlineManager.SaveTime();
-        SaveSystem.SavePlayer(this, miniGameFarm, rebirth, miniGameMine, screenShot, offlineManager);
+
+        PlayerData curData = new(this, miniGameFarm, rebirth, miniGameMine, screenShot, offlineManager);
+        
+        SaveSystem.SavePlayer(curData);
     }
 
     public void LoadPlayer()
