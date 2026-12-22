@@ -210,6 +210,12 @@
         "com.unity.modules.imgui": "1.0.0"
       }
     },
+    "judah4.hsvcolorpickerunity": {
+      "version": "file:judah4.hsvcolorpickerunity",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {}
+    },
     "com.unity.modules.animation": {
       "version": "1.0.0",
       "depth": 0,
