@@ -206,11 +206,11 @@ public class Game : MonoBehaviour
         Fullscreen = toggle;
         if (Fullscreen == true)
         {
-            Screen.SetResolution(Screen.currentResolution.width, Screen.currentResolution.height, FullScreenMode.FullScreenWindow, Screen.currentResolution.refreshRate);
+            Screen.SetResolution(Screen.currentResolution.width, Screen.currentResolution.height, FullScreenMode.FullScreenWindow, Screen.currentResolution.refreshRateRatio);
         }
         if (Fullscreen == false)
         {
-            Screen.SetResolution(800, 600, FullScreenMode.Windowed, Screen.currentResolution.refreshRate);
+            Screen.SetResolution(800, 600, FullScreenMode.Windowed, Screen.currentResolution.refreshRateRatio);
         }
     }
 #endif
