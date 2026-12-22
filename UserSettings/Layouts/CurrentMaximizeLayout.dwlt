@@ -24,7 +24,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 3560
+  controlID: 46
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -97,7 +97,7 @@ MonoBehaviour:
     m_HSlider: 0
     m_VSlider: 0
     m_IgnoreScrollWheelUntilClicked: 0
-    m_EnableMouseInput: 0
+    m_EnableMouseInput: 1
     m_EnableSliderZoomHorizontal: 0
     m_EnableSliderZoomVertical: 0
     m_UniformScale: 1
@@ -153,7 +153,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 3561
+  controlID: 47
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -179,7 +179,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 3562
+  controlID: 48
   draggingID: 0
 --- !u!114 &5
 MonoBehaviour:
@@ -249,15 +249,13 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: []
+      m_SelectedIDs:
+      - m_Data: 38230
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -7488
-      - m_Data: -6178
-      - m_Data: -2004
-      - m_Data: -12
-      - m_Data: 53982
+      - m_Data: -2182
+      - m_Data: -1288
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -350,7 +348,7 @@ MonoBehaviour:
   - {fileID: 11}
   - {fileID: 12}
   m_Selected: 1
-  m_LastSelected: 0
+  m_LastSelected: 3
 --- !u!114 &9
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1018,8 +1016,8 @@ MonoBehaviour:
   m_GroupEditor:
     m_TreeState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 3a6e7ca6
-      m_LastClickedID: -1501794758
+      m_SelectedIDs: 
+      m_LastClickedID: 0
       m_ExpandedIDs: e648e483f24c468e3a6e7ca64bacb5b7669dc9c1243e52dd8047f7df80589ee300da6bf7ffffffff2834cd02e4800922e6e92527363e33290dd2663dd924bc45088bd6510753fe6141b4ab73db97537c
       m_RenameOverlay:
         m_UserAcceptedRename: 0
@@ -1245,7 +1243,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Fonts/Roboto
+    - Assets/Scenes
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1255,28 +1253,27 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 16
   m_LastFolders:
-  - Assets/Fonts/Roboto
+  - Assets/Scenes
   m_LastFoldersGridSize: 16
   m_LastProjectPath: C:\Users\Lemres\UnityProjects\cookieclicker.mp4
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 180}
+    scrollPos: {x: 0, y: 81}
     m_SelectedIDs:
-    - m_Data: 56158
+    - m_Data: 38586
     m_LastClickedID:
-      m_Data: 56158
+      m_Data: 38586
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 37386
-    - m_Data: 37388
-    - m_Data: 37396
-    - m_Data: 38386
-    - m_Data: 38464
-    - m_Data: 38468
-    - m_Data: 38482
-    - m_Data: 38488
+    - m_Data: 38216
+    - m_Data: 38218
+    - m_Data: 38220
+    - m_Data: 38222
+    - m_Data: 38224
+    - m_Data: 38226
+    - m_Data: 38228
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1309,14 +1306,13 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 37386
-    - m_Data: 37388
-    - m_Data: 38386
-    - m_Data: 38464
-    - m_Data: 38468
-    - m_Data: 38482
-    - m_Data: 38488
-    - m_Data: 2147483647
+    - m_Data: 38216
+    - m_Data: 38218
+    - m_Data: 38220
+    - m_Data: 38222
+    - m_Data: 38224
+    - m_Data: 38226
+    - m_Data: 38228
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1343,8 +1339,9 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs: []
-    m_LastClickedInstanceID: 0
+    m_SelectedInstanceIDs:
+    - m_Data: 38230
+    m_LastClickedInstanceID: 38230
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs:
     - m_Data: 218756
@@ -1553,7 +1550,7 @@ MonoBehaviour:
     m_DynamicPanelBehavior: 0
   m_LockTracker:
     m_IsLocked: 0
-  m_LastSelectedObjectID: 53982
+  m_LastSelectedObjectID: 0
 --- !u!114 &17
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1749,36 +1746,6 @@ MonoBehaviour:
     m_OverlaysVisible: 1
     m_DynamicPanelBehavior: 0
   m_WidgetStates:
-    m_Keys:
-    - Display Stats -> Frame Stats
-    - Display Stats -> Bottlenecks
-    - Display Stats -> Detailed Stats
-    - Frequently Used -> Rendering Debug
-    - Frequently Used -> Material Filters
-    - Frequently Used -> Lighting Debug Modes
-    - Rendering -> Pixel Validation
-    - Rendering -> HDR Output
-    - Rendering -> GPU Resident Drawer Settings
-    - Rendering -> Occlusion Context Stats
-    - Rendering -> Instance Culler Stats
-    - Rendering -> Render Graph
-    - Material -> Material Validation
-    - Volume -> Camera
-    - Volume -> Component
-    m_Values:
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
+    m_Keys: []
+    m_Values: []
   m_Settings: {fileID: 0}

@@ -26533,8 +26533,10 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Music:\nElectar: Rec Room\n\n\"Hypnothis\"\n\n\"Klockworx\"\n \n\"Electrodoodle\"\n\n\"Pamgaea\"\n\nKevin
     MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0
-    License\nhttp://creativecommons.org/licenses/by/4.0/\n\nColor Picker:\nhttps://github.com/judah4/HSV-Color-Picker-Unity\n\nFont:
-    Roboto from Google Fonts"
+    License\nhttp://creativecommons.org/licenses/by/4.0/\n\nFont: Roboto from Google
+    Fonts (https://fonts.google.com/specimen/Roboto)\n\nAssets and Plugins:\r\nPlease
+    see Licenses at https://raidenxd2.github.io/CC1-Licenses for the list of libraries
+    and plugins Cookieclicker.mp4 uses."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cde9d39732ea3524898d7986bfd5d09a, type: 2}
   m_sharedMaterial: {fileID: 1377157552198173372, guid: cde9d39732ea3524898d7986bfd5d09a, type: 2}
