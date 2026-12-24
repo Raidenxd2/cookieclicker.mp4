@@ -5,6 +5,6 @@ public class reload : MonoBehaviour
 {
     void Start()
     {
-        SceneManager.LoadScene(1);
+        SceneManager.LoadSceneAsync(1);
     }
 }
